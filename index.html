@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garage Management Services | Parking Operations Arizona | Elevate Parking</title>
+    <meta name="description" content="Professional parking garage management in Arizona. Revenue optimization, staffing, technology, and operations for commercial garages, hospitals, and mixed-use developments. Get a free assessment.">
+    <link rel="canonical" href="https://elevateparking.com/services/garage-management">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Garage Management Services | Elevate Parking">
+    <meta property="og:description" content="Professional parking garage management in Arizona. Revenue optimization, staffing, and technology solutions for commercial properties.">
+    <meta property="og:url" content="https://elevateparking.com/services/garage-management">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #005a87;
+            --primary-dark: #003d5c;
+            --nav-dark: #00263a;
+            --accent: #00a0b0;
+            --text: #333333;
+            --text-light: #666666;
+            --bg-light: #f8f9fa;
+            --border: #e0e0e0;
+            --white: #ffffff;
+            --footer-bg: #1a1a1a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: var(--nav-dark);
+            color: white;
+            padding: 8px 0;
+            font-size: 14px;
+        }
+
+        .top-bar-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-bar-left {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .top-bar a {
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .top-bar a:hover {
+            color: var(--accent);
+        }
+
+        .top-bar svg {
+            width: 16px;
+            height: 16px;
+            stroke: currentColor;
+            stroke-width: 1.5;
+            fill: none;
+        }
+
+        .top-bar-cta {
+            background: var(--accent);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .top-bar-cta:hover {
+            background: #008a99;
+        }
+
+        /* Header */
+        header {
+            background: var(--primary);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            padding: 8px 0;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s;
+        }
+
+        nav a:hover {
+            border-bottom-color: var(--accent);
+        }
+
+        .header-cta {
+            background: white;
+            color: var(--primary);
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .header-cta:hover {
+            background: var(--accent);
+            color: white;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: var(--bg-light);
+            padding: 15px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .breadcrumb-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            font-size: 14px;
+        }
+
+        .breadcrumb a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .breadcrumb span {
+            color: var(--text-light);
+            margin: 0 8px;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero-icon {
+            margin-bottom: 30px;
+        }
+
+        .hero-icon svg {
+            width: 120px;
+            height: 120px;
+            stroke: white;
+            stroke-width: 1;
+            fill: none;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 20px;
+            opacity: 0.95;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-cta {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 5px;
+            font-weight: 700;
+            font-size: 18px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .hero-cta:hover {
+            background: white;
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        /* Section */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-alt {
+            background: var(--bg-light);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 32px;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+        }
+
+        .section-header p {
+            font-size: 18px;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+
+        .feature-icon {
+            margin-bottom: 20px;
+        }
+
+        .feature-icon svg {
+            width: 48px;
+            height: 48px;
+            stroke: var(--primary);
+            stroke-width: 1.5;
+            fill: none;
+        }
+
+        .feature-card h3 {
+            font-size: 18px;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Stats Row */
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            padding: 50px 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            margin: 50px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-top: 8px;
+        }
+
+        /* Two Column Content */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .content-block h2 {
+            font-size: 28px;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+        }
+
+        .content-block p {
+            font-size: 16px;
+            color: var(--text);
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .content-list {
+            list-style: none;
+        }
+
+        .content-list li {
+            padding: 12px 0;
+            padding-left: 30px;
+            position: relative;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .content-list li:last-child {
+            border-bottom: none;
+        }
+
+        .content-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 18px;
+            width: 8px;
+            height: 8px;
+            background: var(--accent);
+            border-radius: 50%;
+        }
+
+        /* Facility Types */
+        .facility-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .facility-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .facility-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .facility-icon {
+            margin-bottom: 15px;
+        }
+
+        .facility-icon svg {
+            width: 40px;
+            height: 40px;
+            stroke: var(--primary);
+            stroke-width: 1.5;
+            fill: none;
+        }
+
+        .facility-card h3 {
+            font-size: 16px;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+        }
+
+        .facility-card p {
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        /* Locations Grid */
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .location-link {
+            display: block;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            transition: all 0.3s;
+        }
+
+        .location-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .location-link h3 {
+            font-size: 18px;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        .location-link p {
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            opacity: 0.95;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 35px;
+            border-radius: 5px;
+            font-weight: 700;
+            font-size: 16px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .cta-btn-primary {
+            background: var(--accent);
+            color: white;
+        }
+
+        .cta-btn-primary:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        .cta-btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .cta-btn-secondary:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        .cta-btn svg {
+            width: 20px;
+            height: 20px;
+            stroke: currentColor;
+            stroke-width: 2;
+            fill: none;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--footer-bg);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand .logo {
+            font-size: 24px;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .footer-brand p {
+            font-size: 14px;
+            color: #aaa;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .footer-column h4 {
+            font-size: 16px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .footer-column a {
+            display: block;
+            color: #aaa;
+            text-decoration: none;
+            font-size: 14px;
+            margin-bottom: 10px;
+            transition: color 0.3s;
+        }
+
+        .footer-column a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #333;
+            padding-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 14px;
+            color: #aaa;
+        }
+
+        /* Chat Widget */
+        .chat-widget {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+
+        .chat-btn {
+            width: 60px;
+            height: 60px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(0,160,176,0.4);
+            transition: transform 0.3s;
+        }
+
+        .chat-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .chat-btn svg {
+            width: 28px;
+            height: 28px;
+            stroke: white;
+            stroke-width: 2;
+            fill: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            nav {
+                display: none;
+            }
+
+            .features-grid,
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-row,
+            .facility-grid,
+            .locations-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .stats-row,
+            .facility-grid,
+            .locations-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Service",
+                "name": "Garage Management Services",
+                "description": "Professional parking garage management including staffing, revenue optimization, technology integration, and full operations oversight for commercial properties across Arizona.",
+                "serviceType": "Parking Garage Management",
+                "provider": {
+                    "@type": "LocalBusiness",
+                    "name": "Elevate Parking",
+                    "telephone": "(480) 300-7272"
+                },
+                "areaServed": {
+                    "@type": "State",
+                    "name": "Arizona"
+                }
+            },
+            {
+                "@type": "LocalBusiness",
+                "name": "Elevate Parking",
+                "telephone": "(480) 300-7272",
+                "email": "info@elevateparking.com",
+                "url": "https://elevateparking.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Scottsdale",
+                    "addressRegion": "AZ",
+                    "addressCountry": "US"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "https://elevateparking.com"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Services",
+                        "item": "https://elevateparking.com/services"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Garage Management",
+                        "item": "https://elevateparking.com/services/garage-management"
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="top-bar-left">
+                <a href="tel:4803007272">
+                    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    (480) 300-7272
+                </a>
+                <a href="mailto:info@elevateparking.com">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+                    info@elevateparking.com
+                </a>
+            </div>
+            <a href="/contact" class="top-bar-cta">Get Free Assessment</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <a href="/" class="logo">ELEVATE<span>.</span></a>
+            <nav>
+                <a href="/services">Services</a>
+                <a href="/locations">Locations</a>
+                <a href="/industries">Industries</a>
+                <a href="/about">About</a>
+                <a href="/careers">Careers</a>
+                <a href="/contact">Contact</a>
+            </nav>
+            <a href="tel:4803007272" class="header-cta">Call Now</a>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="breadcrumb-content">
+            <a href="/">Home</a>
+            <span>›</span>
+            <a href="/services">Services</a>
+            <span>›</span>
+            Garage Management
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-icon">
+                <!-- Garage Icon - 2D Stroke -->
+                <svg viewBox="0 0 120 120">
+                    <rect x="10" y="40" width="100" height="70" rx="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M10 55 L60 20 L110 55" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="30" y="70" width="60" height="40" rx="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M30 85 L90 85" stroke-linecap="round"/>
+                    <circle cx="45" cy="95" r="6"/>
+                    <circle cx="75" cy="95" r="6"/>
+                    <path d="M38 78 L82 78" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <h1>Garage Management Services</h1>
+            <p>Full-service parking garage operations including staffing, revenue optimization, technology integration, and maintenance oversight for commercial properties across Arizona.</p>
+            <a href="/contact" class="hero-cta">Request Assessment</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comprehensive Garage Operations</h2>
+                <p>Everything you need to maximize your parking asset's performance and profitability</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <!-- Revenue Icon -->
+                        <svg viewBox="0 0 48 48">
+                            <path d="M24 4 L24 44" stroke-linecap="round"/>
+                            <path d="M18 12 C18 8 22 8 24 8 C28 8 30 10 30 14 C30 18 26 18 24 18 C20 18 18 20 18 24 C18 28 22 30 24 30 C28 30 30 28 30 28" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="24" cy="24" r="20"/>
+                        </svg>
+                    </div>
+                    <h3>Revenue Optimization</h3>
+                    <p>Data-driven pricing strategies, demand forecasting, and occupancy management to maximize your garage's revenue potential and ROI.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <!-- Team Icon -->
+                        <svg viewBox="0 0 48 48">
+                            <circle cx="24" cy="12" r="8"/>
+                            <path d="M10 40 C10 30 16 24 24 24 C32 24 38 30 38 40" stroke-linecap="round"/>
+                            <circle cx="40" cy="16" r="5"/>
+                            <path d="M46 36 C46 30 42 26 38 26" stroke-linecap="round"/>
+                            <circle cx="8" cy="16" r="5"/>
+                            <path d="M2 36 C2 30 6 26 10 26" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Professional Staffing</h3>
+                    <p>Trained attendants, cashiers, and supervisors with thorough background checks, ongoing training, and performance monitoring.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <!-- Technology Icon -->
+                        <svg viewBox="0 0 48 48">
+                            <rect x="6" y="8" width="36" height="28" rx="2"/>
+                            <path d="M6 28 L42 28"/>
+                            <path d="M18 36 L18 42"/>
+                            <path d="M30 36 L30 42"/>
+                            <path d="M14 42 L34 42"/>
+                            <circle cx="24" cy="18" r="6"/>
+                            <path d="M24 12 L24 14"/>
+                            <path d="M24 22 L24 24"/>
+                            <path d="M18 18 L20 18"/>
+                            <path d="M28 18 L30 18"/>
+                        </svg>
+                    </div>
+                    <h3>Technology Integration</h3>
+                    <p>PARCS systems, LPR, mobile payment, reservation platforms, and real-time reporting dashboards for modern operations.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <!-- Security Icon -->
+                        <svg viewBox="0 0 48 48">
+                            <path d="M24 4 L40 10 L40 22 C40 34 24 44 24 44 C24 44 8 34 8 22 L8 10 L24 4 Z" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M16 24 L22 30 L34 18" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Security & Safety</h3>
+                    <p>24/7 monitoring, emergency protocols, lighting audits, and incident management to ensure a safe environment for all users.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <!-- Maintenance Icon -->
+                        <svg viewBox="0 0 48 48">
+                            <path d="M28 8 L40 20 L36 24 L24 12 Z" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M40 20 C44 24 44 30 40 34 C36 38 30 38 26 34" stroke-linecap="round"/>
+                            <circle cx="16" cy="32" r="10"/>
+                            <path d="M12 32 L20 32"/>
+                            <path d="M16 28 L16 36"/>
+                        </svg>
+                    </div>
+                    <h3>Maintenance Oversight</h3>
+                    <p>Preventive maintenance programs, equipment servicing, cleaning schedules, and infrastructure assessments to protect your investment.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <!-- Report Icon -->
+                        <svg viewBox="0 0 48 48">
+                            <rect x="8" y="4" width="32" height="40" rx="2"/>
+                            <path d="M14 14 L34 14"/>
+                            <path d="M14 22 L34 22"/>
+                            <path d="M14 30 L26 30"/>
+                            <path d="M14 38 L22 38"/>
+                        </svg>
+                    </div>
+                    <h3>Detailed Reporting</h3>
+                    <p>Monthly financial statements, occupancy analytics, incident reports, and performance metrics with complete transparency.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Row -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="stats-row">
+                <div class="stat-item">
+                    <div class="stat-number">25+</div>
+                    <div class="stat-label">Garages Managed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">15K+</div>
+                    <div class="stat-label">Parking Spaces</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">23%</div>
+                    <div class="stat-label">Avg Revenue Increase</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Operations Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Two Column Content -->
+    <section class="section">
+        <div class="container">
+            <div class="two-column">
+                <div class="content-block">
+                    <h2>Why Property Owners Choose Elevate</h2>
+                    <p>Managing a parking garage requires specialized expertise that most property owners don't have in-house. Our team brings decades of combined experience in parking operations, allowing you to focus on your core business while we maximize your asset's performance.</p>
+                    <p>From day-to-day operations to long-term strategic planning, we handle every aspect of garage management with the same attention to detail and commitment to excellence that defines Elevate.</p>
+                </div>
+
+                <div class="content-block">
+                    <ul class="content-list">
+                        <li>Increase revenue 15-30% through optimized pricing and utilization</li>
+                        <li>Reduce operating costs with efficient staffing and vendor management</li>
+                        <li>Improve customer satisfaction with professional service and technology</li>
+                        <li>Minimize liability with comprehensive insurance and safety protocols</li>
+                        <li>Extend equipment life through preventive maintenance programs</li>
+                        <li>Access real-time data and transparent financial reporting</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facility Types -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>Facilities We Manage</h2>
+                <p>Tailored solutions for every type of parking facility</p>
+            </div>
+
+            <div class="facility-grid">
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <!-- Office Building Icon -->
+                        <svg viewBox="0 0 40 40">
+                            <rect x="5" y="8" width="30" height="28" rx="2"/>
+                            <path d="M5 16 L35 16"/>
+                            <path d="M5 24 L35 24"/>
+                            <path d="M5 32 L35 32"/>
+                            <path d="M13 8 L13 36"/>
+                            <path d="M20 8 L20 36"/>
+                            <path d="M27 8 L27 36"/>
+                        </svg>
+                    </div>
+                    <h3>Commercial Garages</h3>
+                    <p>Office buildings, mixed-use</p>
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <!-- Hospital Icon -->
+                        <svg viewBox="0 0 40 40">
+                            <rect x="8" y="10" width="24" height="26" rx="2"/>
+                            <path d="M14 10 L14 4 L26 4 L26 10"/>
+                            <path d="M20 16 L20 28"/>
+                            <path d="M14 22 L26 22"/>
+                        </svg>
+                    </div>
+                    <h3>Healthcare Facilities</h3>
+                    <p>Hospitals, medical centers</p>
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <!-- Retail Icon -->
+                        <svg viewBox="0 0 40 40">
+                            <path d="M4 14 L8 4 L32 4 L36 14 L36 36 L4 36 L4 14 Z"/>
+                            <path d="M4 14 L36 14"/>
+                            <rect x="14" y="22" width="12" height="14"/>
+                        </svg>
+                    </div>
+                    <h3>Retail Centers</h3>
+                    <p>Malls, shopping centers</p>
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <!-- Hotel Icon -->
+                        <svg viewBox="0 0 40 40">
+                            <rect x="6" y="8" width="28" height="28" rx="2"/>
+                            <path d="M6 16 L34 16"/>
+                            <circle cx="20" cy="12" r="2"/>
+                            <rect x="10" y="20" width="6" height="6"/>
+                            <rect x="24" y="20" width="6" height="6"/>
+                            <rect x="10" y="30" width="6" height="6"/>
+                            <rect x="24" y="30" width="6" height="6"/>
+                        </svg>
+                    </div>
+                    <h3>Hotels & Resorts</h3>
+                    <p>Guest parking operations</p>
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <!-- Residential Icon -->
+                        <svg viewBox="0 0 40 40">
+                            <path d="M4 20 L20 6 L36 20"/>
+                            <rect x="8" y="20" width="24" height="16"/>
+                            <rect x="16" y="26" width="8" height="10"/>
+                        </svg>
+                    </div>
+                    <h3>Residential</h3>
+                    <p>Apartments, condos, HOAs</p>
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <!-- Airport Icon -->
+                        <svg viewBox="0 0 40 40">
+                            <path d="M20 4 L20 36"/>
+                            <path d="M8 20 L20 12 L32 20"/>
+                            <path d="M12 32 L20 28 L28 32"/>
+                            <circle cx="20" cy="8" r="3"/>
+                        </svg>
+                    </div>
+                    <h3>Transportation</h3>
+                    <p>Airports, transit centers</p>
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <!-- University Icon -->
+                        <svg viewBox="0 0 40 40">
+                            <path d="M20 4 L36 12 L20 20 L4 12 Z"/>
+                            <path d="M8 14 L8 28"/>
+                            <path d="M32 14 L32 28"/>
+                            <path d="M8 28 L20 34 L32 28"/>
+                            <path d="M20 20 L20 34"/>
+                        </svg>
+                    </div>
+                    <h3>Education</h3>
+                    <p>Universities, campuses</p>
+                </div>
+
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <!-- Municipal Icon -->
+                        <svg viewBox="0 0 40 40">
+                            <rect x="6" y="18" width="28" height="18"/>
+                            <path d="M6 18 L20 8 L34 18"/>
+                            <path d="M12 18 L12 36"/>
+                            <path d="M20 18 L20 36"/>
+                            <path d="M28 18 L28 36"/>
+                            <rect x="16" y="10" width="8" height="8"/>
+                        </svg>
+                    </div>
+                    <h3>Municipal</h3>
+                    <p>City garages, public lots</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Garage Management by Location</h2>
+                <p>Professional parking operations across the Valley</p>
+            </div>
+
+            <div class="locations-grid">
+                <a href="/phoenix/garage-management" class="location-link">
+                    <h3>Phoenix</h3>
+                    <p>Downtown & Midtown</p>
+                </a>
+                <a href="/scottsdale" class="location-link">
+                    <h3>Scottsdale</h3>
+                    <p>Kierland & Airpark</p>
+                </a>
+                <a href="/tempe/garage-management" class="location-link">
+                    <h3>Tempe</h3>
+                    <p>Mill Avenue & ASU Area</p>
+                </a>
+                <a href="/chandler" class="location-link">
+                    <h3>Chandler</h3>
+                    <p>Price Corridor</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Elevate Your Garage Operations?</h2>
+            <p>Schedule a free assessment and discover how we can optimize your parking asset's performance and profitability.</p>
+            <div class="cta-buttons">
+                <a href="/contact" class="cta-btn cta-btn-primary">
+                    Request Assessment
+                    <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="tel:4803007272" class="cta-btn cta-btn-secondary">
+                    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    (480) 300-7272
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo">ELEVATE<span>.</span></a>
+                    <p>Arizona's premier parking management company. Female-owned and operated, delivering exceptional service since 2008.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <a href="/services/valet-parking">Valet Parking</a>
+                    <a href="/services/event-parking">Event Parking</a>
+                    <a href="/services/garage-management">Garage Management</a>
+                    <a href="/services/healthcare-parking">Healthcare</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Locations</h4>
+                    <a href="/scottsdale">Scottsdale</a>
+                    <a href="/phoenix">Phoenix</a>
+                    <a href="/tempe">Tempe</a>
+                    <a href="/paradise-valley">Paradise Valley</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <a href="/about">About Us</a>
+                    <a href="/careers">Careers</a>
+                    <a href="/contact">Contact</a>
+                    <a href="/blog">Blog</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <a href="tel:4803007272">(480) 300-7272</a>
+                    <a href="mailto:info@elevateparking.com">info@elevateparking.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elevate Parking. All rights reserved.</p>
+                <p>Female-Owned Business | Arizona</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget">
+        <div class="chat-btn">
+            <svg viewBox="0 0 24 24">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+        </div>
+    </div>
+</body>
+</html>
